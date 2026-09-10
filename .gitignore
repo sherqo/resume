@@ -5,6 +5,7 @@ output/
 *.out
 *.pdf
 !public/resume.pdf
+!public/Sharqawy_Wael_Resume.pdf
 *.synctex.gz
 *.fls
 *.fdb_latexmk

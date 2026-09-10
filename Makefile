@@ -10,6 +10,7 @@ all: $(BUILDDIR) $(OUTDIR) $(PUBLICDIR)
 	@pdflatex -interaction=nonstopmode -output-directory=$(BUILDDIR) $(MAIN)
 	@cp $(BUILDDIR)/$(MAIN).pdf $(OUTDIR)/$(OUT)_$(DATE).pdf
 	@cp $(BUILDDIR)/$(MAIN).pdf $(PUBLICDIR)/resume.pdf
+	@cp $(BUILDDIR)/$(MAIN).pdf $(PUBLICDIR)/Sharqawy_Wael_Resume.pdf
 	@echo '<meta http-equiv="refresh" content="0; url=resume.pdf">' > $(PUBLICDIR)/index.html
 
 dated: all
